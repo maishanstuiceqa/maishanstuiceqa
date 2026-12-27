@@ -6,16 +6,61 @@
 
 About three years in QA across web, mobile, SaaS and IoT-related software. I automate UI tests, test APIs, check data with SQL and trace problems through logs.
 
-**Tools:** Playwright, Selenium (Java, TestNG, JUnit), TypeScript, Postman, REST, SQL, Oracle, k6, JMeter, Kibana, Jira. AI assistants: Gemini CLI, Claude, Google Antigravity, ChatGPT.
+**Tools:** Playwright, Selenium (Java, TestNG, JUnit), TypeScript, Postman, REST, SQL, Oracle, k6, JMeter, Kibana, Jira, Katalon Studio. AI assistants: Gemini CLI, Claude, Google Antigravity, ChatGPT.
 
 ## Projects I have tested
 
 Client and employer projects are private, so each entry describes the work, not the code.
 
-- **IoT-integrated platform (Therap Connect):** communication between software services and connected devices: device workflows, backend processes and API behaviour. Functional, regression, smoke and end-to-end testing. Postman, SQL, Kibana, Playwright.
-- **APEX, omnichannel headless e-commerce (web and mobile):** wrote and automated test cases with Selenium, Java, TestNG and JUnit. Functional and API testing on mobile and PC, Postman, k6 performance tests, defects in Jira, client UAT.
-- **DocIT, AWS-hosted learning management system:** functional, regression and Selenium automation testing. Checked LMS workflows and user permissions, and worked with developers on critical defects.
-- **HQ3, Bangla audio-to-text platform:** test plans and test cases, then manual and automated testing. API, functional and regression testing, including transcription accuracy and workflow reliability.
+### Therap Connect: IoT-integrated platform
+
+**About:** a software platform where services communicate with connected IoT devices. The focus is reliable communication between the software and the devices.
+
+**What I did:**
+- Functional, regression, smoke and end-to-end testing of IoT-related workflows.
+- Validated device-specific functionality and the interactions between IoT devices and backend services.
+- API testing with Postman to verify request and response accuracy and backend behaviour.
+- Database testing with SQL queries to check data integrity and consistency.
+- Log analysis with Kibana to investigate issues, trace backend activity and troubleshoot unexpected behaviour.
+- Used AI-assisted testing tools such as Antigravity CLI to improve regression coverage and testing efficiency.
+- Worked with developers to investigate, reproduce and resolve complex defects, and tested critical workflows and edge cases.
+
+**Tools:** Postman, SQL, Kibana, Playwright, Antigravity CLI
+
+### APEX: omnichannel, headless e-commerce platform
+
+**About:** an online store where buyers can browse product categories and buy shoes and apparel (sneakers, sandals, shirts, jeans and more). The goal was an omnichannel, headless e-commerce platform that competes with local and international ones.
+
+**What I did:**
+- Wrote detailed test cases and automated them.
+- Functional and API testing on both mobile and PC.
+- Documented results in test reports.
+- Took part in client User Acceptance Testing (UAT) sessions.
+- Contributed to team meetings on project requirements and worked with colleagues to resolve problems.
+
+**Tools:** Selenium, Java, TestNG, JUnit, Katalon Studio, Postman, k6, Jira
+
+### DocIT: AWS-hosted learning management system
+
+**About:** a web-based learning management system (LMS) that delivers educational content.
+
+**What I did:**
+- Functional, regression and automation testing.
+- Wrote and ran automation scripts with Selenium, Java, TestNG and JUnit.
+- Validated LMS workflows, user permissions and core functionality.
+- Identified, documented and tracked defects in Jira.
+- Worked with developers to investigate and resolve critical issues.
+
+**Tools:** Selenium, Java, TestNG, JUnit, Jira
+
+### HQ3: Bangla audio transcription platform
+
+**About:** a full-featured platform for HQ3 Technologies and Hishab.co that lets users transcribe audio files into text and generate reports.
+
+**What I did:**
+- Key member of the project team, responsible for the test plans and detailed test cases covering all parts of the system.
+- Manual testing together with automated testing.
+- API, functional and regression testing, including transcription accuracy and workflow reliability.
 
 ## Testing work I do
 
