@@ -2,15 +2,15 @@
 
 **Software Quality Assurance (SQA) Engineer | Test Automation, API Testing | Dhaka, Bangladesh**
 
-[LinkedIn](https://www.linkedin.com/in/maishanstuice/) | [Projects on LinkedIn](https://www.linkedin.com/in/maishanstuice/details/projects/) | [maisha.nstu.ice@gmail.com](mailto:maisha.nstu.ice@gmail.com)
+[Portfolio](https://maishanstuiceqa.github.io/) | [LinkedIn](https://www.linkedin.com/in/maishanstuice/) | [Projects on LinkedIn](https://www.linkedin.com/in/maishanstuice/details/projects/) | [maisha.nstu.ice@gmail.com](mailto:maisha.nstu.ice@gmail.com)
 
-About three years in QA across web, mobile, SaaS and IoT-related software. I automate UI tests, test APIs, check data with SQL and trace problems through logs.
+More than three years in QA across web, mobile, SaaS and IoT-related software. I automate UI tests, test APIs, check data with SQL and trace problems through logs.
 
-**Tools:** Playwright, Selenium (Java, TestNG, JUnit), TypeScript, Postman, REST, SQL, Oracle, k6, JMeter, Kibana, Jira, Katalon Studio. AI assistants: Gemini CLI, Claude, Google Antigravity, ChatGPT.
+**Tools:** Playwright, Selenium (Java, TestNG, JUnit), Postman, REST, SQL, Oracle, k6, JMeter, Kibana, Jira, Katalon Studio. AI assistants: Gemini CLI, Claude, Google Antigravity, ChatGPT.
 
 ## Projects I have tested
 
-Client and employer projects are private, so each entry describes the work, not the code. Click a project to jump to its details.
+There is no public code for these projects, so each entry describes the work, not the code. Click a project to jump to its details, or read the [case files on my portfolio](https://maishanstuiceqa.github.io/work).
 
 | Project | Type | What I tested |
 |---|---|---|
@@ -32,7 +32,7 @@ Client and employer projects are private, so each entry describes the work, not 
 - Used AI-assisted testing tools such as Antigravity CLI to improve regression coverage and testing efficiency.
 - Worked with developers to investigate, reproduce and resolve complex defects, and tested critical workflows and edge cases.
 
-**Tools:** Postman, SQL, Kibana, Playwright, Antigravity CLI
+**Tools:** Postman, SQL, Kibana, Antigravity CLI
 
 ### APEX: omnichannel, headless e-commerce platform
 
@@ -71,16 +71,16 @@ Client and employer projects are private, so each entry describes the work, not 
 
 ## Testing work I do
 
-- **UI automation:** Playwright and Selenium coverage of key user journeys, so the same checks run on every build. Selenium scripts in Java with TestNG and JUnit for regression.
+- **UI automation:** Playwright and Selenium coverage of key user journeys, so the same checks can be repeated. Selenium scripts in Java with TestNG and JUnit for regression.
 - **API, database and log checks:** Postman for response codes, payloads and business rules. SQL for data integrity and consistency. Kibana to trace requests and investigate errors.
 - **Release safety:** smoke tests after builds and releases, and investigation of differences between production and QA in scheduled and device-specific workflows, with fixes verified together with developers.
 - **Performance testing:** k6 tests on web and mobile application workflows.
-- **AI-assisted testing:** Gemini CLI, Claude and Google Antigravity for test-scenario design, test-case refinement, automation scripts and regression coverage. I review every output before using it.
+- **AI-assisted testing:** Gemini CLI, Claude and Google Antigravity for test-scenario design, test-case refinement, automation scripts and regression coverage.
 - **Documentation:** test cases, scenarios, plans and QA reports, with defects tracked in Jira.
 
 ## Writing
 
-My own posts on LinkedIn, newest first:
+My own posts on LinkedIn, newest first. More on my [portfolio](https://maishanstuiceqa.github.io/writing).
 
 | When | Post | In one line |
 |---|---|---|
@@ -94,5 +94,6 @@ My own posts on LinkedIn, newest first:
 
 If you would like to talk about QA, test automation or API testing work, send me a message.
 
+- Portfolio: [maishanstuiceqa.github.io](https://maishanstuiceqa.github.io/)
 - LinkedIn: [maishanstuice](https://www.linkedin.com/in/maishanstuice/)
 - Email: [maisha.nstu.ice@gmail.com](mailto:maisha.nstu.ice@gmail.com)
