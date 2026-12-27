@@ -1,8 +1,19 @@
 # Maisha Tasnim
 
-Software Quality Assurance Engineer | Dhaka, Bangladesh
+Software QA Engineer | Dhaka, Bangladesh
 
-I test web-based, mobile, SaaS and IoT-related software, both manually and with automation. My work covers API testing, SQL-based database validation, performance testing and log analysis with Kibana. I work with Playwright and Selenium, and I use AI assistants (Gemini CLI, Claude, Google Antigravity) to help with test design, automation scripts and regression testing.
+I test web-based, mobile, SaaS and IoT-related software, both manually and with automation. My work covers API testing, SQL-based database validation, performance testing and log analysis with Kibana. Current role: Software Engineer (QA), Therap (BD) Ltd.
+
+## Tools
+
+| Area | Tools |
+|---|---|
+| Test automation | Playwright, Selenium, TypeScript, Java, TestNG, JUnit |
+| API and database | Postman, REST, SQL, Oracle |
+| Performance | k6, JMeter |
+| Logs and debugging | Kibana |
+| Tracking | Jira |
+| AI-assisted QA | Gemini CLI, Claude, Google Antigravity, ChatGPT: used for test design, automation scripts and regression testing |
 
 ## Experience
 
@@ -31,17 +42,6 @@ Employer projects are private, so this describes my part, not the code.
 | **APEX** (e-commerce, web and mobile) | Wrote and automated test cases with Selenium, Java, TestNG and JUnit. API testing with Postman, performance testing with k6, defect reporting in Jira, client UAT. |
 | **DocIT** (learning management system on AWS) | Selenium automation, functional and regression testing. Checked LMS workflows and user permissions and worked with developers on fixes. |
 | **HQ3** (Bangla audio-to-text platform) | Test plans and test cases. API, functional and regression testing, including transcription accuracy and workflow reliability. |
-
-## Tools
-
-| Area | Tools |
-|---|---|
-| Test automation | Playwright, Selenium, TypeScript, Java, TestNG, JUnit |
-| API and database | Postman, REST, SQL, Oracle |
-| Performance | k6, JMeter |
-| Logs and debugging | Kibana |
-| Tracking | Jira |
-| AI-assisted QA | Gemini CLI, Claude, Google Antigravity, ChatGPT |
 
 ## Education
 
