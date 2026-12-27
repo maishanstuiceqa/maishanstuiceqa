@@ -2,7 +2,7 @@
 
 **Software Quality Assurance (SQA) Engineer | Test Automation, API Testing | Dhaka, Bangladesh**
 
-[LinkedIn](https://www.linkedin.com/in/maishanstuice/) | [maisha.nstu.ice@gmail.com](mailto:maisha.nstu.ice@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/maishanstuice/) | [Projects on LinkedIn](https://www.linkedin.com/in/maishanstuice/details/projects/) | [maisha.nstu.ice@gmail.com](mailto:maisha.nstu.ice@gmail.com)
 
 About three years in QA across web, mobile, SaaS and IoT-related software. I automate UI tests, test APIs, check data with SQL and trace problems through logs.
 
@@ -10,7 +10,14 @@ About three years in QA across web, mobile, SaaS and IoT-related software. I aut
 
 ## Projects I have tested
 
-Client and employer projects are private, so each entry describes the work, not the code.
+Client and employer projects are private, so each entry describes the work, not the code. Click a project to jump to its details.
+
+| Project | Type | What I tested |
+|---|---|---|
+| [Therap Connect](#therap-connect-iot-integrated-platform) | IoT platform | Device workflows, backend processes and APIs: functional, regression, smoke and end-to-end testing with Postman, SQL and Kibana. |
+| [APEX](#apex-omnichannel-headless-e-commerce-platform) | E-commerce, web and mobile | Automated test cases, functional and API testing on mobile and PC, client UAT. |
+| [DocIT](#docit-aws-hosted-learning-management-system) | Learning management system | Selenium automation, regression testing, LMS workflows and user permissions. |
+| [HQ3](#hq3-bangla-audio-transcription-platform) | Bangla audio-to-text platform | Test plans and test cases, API, functional and regression testing, transcription accuracy. |
 
 ### Therap Connect: IoT-integrated platform
 
@@ -82,3 +89,10 @@ My own posts on LinkedIn, newest first:
 | Nov 2026 | [Serena + Graphify + Claude Code: a QA engineer's AI toolkit](https://www.linkedin.com/feed/update/urn:li:share:7532106930534825984/) | A code knowledge graph shows what a change touches, and symbol-level navigation helps find the tests to update. |
 | Nov 2026 | [Graphify for QA and SDET work](https://www.linkedin.com/feed/update/urn:li:share:7530661398251585536/) | A knowledge graph of the codebase saves tokens and supports impact analysis for regression testing. |
 | Aug 2026 | [Playwright: toBeAttached() vs toBeVisible()](https://www.linkedin.com/feed/update/urn:li:share:7497297080177045504/) | An element in the DOM is not the same as an element a user can see. Pick the assertion that matches the requirement. |
+
+## Get in touch
+
+If you would like to talk about QA, test automation or API testing work, send me a message.
+
+- LinkedIn: [maishanstuice](https://www.linkedin.com/in/maishanstuice/)
+- Email: [maisha.nstu.ice@gmail.com](mailto:maisha.nstu.ice@gmail.com)
