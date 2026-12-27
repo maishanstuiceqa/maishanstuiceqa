@@ -28,11 +28,12 @@ Client and employer projects are private, so each entry describes the work, not 
 
 ## Writing
 
-My own posts on [LinkedIn](https://www.linkedin.com/in/maishanstuice/recent-activity/all/), newest first:
+My own posts on LinkedIn, newest first:
 
 | When | Post | In one line |
 |---|---|---|
-| Dec 2026 | Is Manual QA becoming obsolete? | No, but the role is changing: fundamentals, programming, Playwright, API testing, CI/CD and AI as an assistant. |
-| Nov 2026 | AI makes coding faster, but are we making software safer? | After an AI-assisted fix, QA should ask what else the change could break: impact analysis and targeted regression. |
-| Nov 2026 | Serena + Graphify + Claude Code: a QA engineer's AI toolkit | A code knowledge graph shows what a change touches, and symbol-level navigation helps find the tests to update. |
-| Aug 2026 | Playwright: toBeAttached() vs toBeVisible() | An element in the DOM is not the same as an element a user can see. Pick the assertion that matches the requirement. |
+| Dec 2026 | [Is Manual QA becoming obsolete?](https://www.linkedin.com/feed/update/urn:li:share:7536463442728296449/) | No, but the role is changing: fundamentals, programming, Playwright, API testing, CI/CD and AI as an assistant. |
+| Nov 2026 | [AI makes coding faster, but are we making software safer?](https://www.linkedin.com/feed/update/urn:li:share:7532432487915118592/) | After an AI-assisted fix, QA should ask what else the change could break: impact analysis and targeted regression. |
+| Nov 2026 | [Serena + Graphify + Claude Code: a QA engineer's AI toolkit](https://www.linkedin.com/feed/update/urn:li:share:7532106930534825984/) | A code knowledge graph shows what a change touches, and symbol-level navigation helps find the tests to update. |
+| Nov 2026 | [Graphify for QA and SDET work](https://www.linkedin.com/feed/update/urn:li:share:7530661398251585536/) | A knowledge graph of the codebase saves tokens and supports impact analysis for regression testing. |
+| Aug 2026 | [Playwright: toBeAttached() vs toBeVisible()](https://www.linkedin.com/feed/update/urn:li:share:7497297080177045504/) | An element in the DOM is not the same as an element a user can see. Pick the assertion that matches the requirement. |
